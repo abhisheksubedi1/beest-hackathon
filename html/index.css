@@ -1,0 +1,12 @@
+h1{
+    color :brown
+}
+p{
+    color:hotpink; font-style: italic; text-underline-offset: calc();
+}
+body {
+     background-color:blanchedalmond;
+}s
+select {
+    background-color:rebeccapurple;
+}

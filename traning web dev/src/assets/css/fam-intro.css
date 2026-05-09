@@ -1,0 +1,23 @@
+*{
+    margin: 20px;
+    padding: 20px;
+}
+body{
+    background-color: rgb(244, 217, 231);
+    font-family:cursive;
+    
+}
+h2{  
+    text-decoration:underline;
+}
+.div1, .div2,.div3{
+    height: 600px;
+    background-color: antiquewhite;
+    text-align: center;
+    
+} 
+
+img{
+    height: 270px;
+    width: auto;
+}
